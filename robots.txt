@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /transport-logistic/
+
+Sitemap: https://stackiid.github.io/transport-logistic/sitemap.xml
